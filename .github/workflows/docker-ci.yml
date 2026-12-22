@@ -35,7 +35,7 @@ jobs:
         node: ${{ fromJSON(inputs.node-versions) }}
     steps:
       - name: Preparar ambiente
-        uses: TU_USUARIO/ci-central/setup-ambiente@main
+        uses: ezequielmasi/ci-central/setup-ambiente@main
         with:
           node-version: ${{ matrix.node }}
       - run: npm ci
@@ -52,7 +52,7 @@ jobs:
     steps:
       # A: preparación del entorno
       - name: Preparar ambiente
-        uses: TU_USUARIO/ci-central/setup-ambiente@main
+        uses: ezequielmasi/ci-central/setup-ambiente@main
         with:
           node-version: ${{ inputs.node-version }}
 
